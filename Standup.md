@@ -1,6 +1,9 @@
-# Woensdag 11 oktober 
+# Standup 
+
+Datum: Woensdag 11 oktober 
 
 ## Rolverdeling
+
 
 * fatih: Main bouwen en stylen 
 * Arexan: Promise page bouwen/stylen 
