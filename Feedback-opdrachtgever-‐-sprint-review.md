@@ -8,6 +8,7 @@ voor direction order
 **Design:**
 - Font niet goed ingeladen
 - Vlaggen bij talen "en" en "por" niet handig hoort niet bij de huisstijl
+- Kleuren van de knop "Sponser" hoort niet bij de design
 
 
 Opdrachtgevers gaan verder naar de website en design kijken en zullen terugkomen met meer feedback!
